@@ -1,0 +1,9 @@
+csrc/
+simv.daidir/
+verdiLog/
+*.log
+novas*
+simv
+ucli.key
+verdi_config_file
+waves.fsdb
